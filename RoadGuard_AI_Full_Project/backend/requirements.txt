@@ -1,0 +1,8 @@
+# CPU-only install. Install torch first from the CPU index (see README):
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+fastapi==0.162.4
+uvicorn[standard]==0.54.0
+python-multipart==0.0.33
+ultralytics==8.4.210
+pillow==13.0.0
+huggingface_hub==2.4.0
