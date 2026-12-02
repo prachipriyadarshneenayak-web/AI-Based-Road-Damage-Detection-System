@@ -24,3 +24,5 @@ backend/uploads/*
 
 # YOLO Model Weights
 backend/yolo11n.pt
+# Local project backup
+AI-Based-Road-Damage-Detection-System-main (1).zip
